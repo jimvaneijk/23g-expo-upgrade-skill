@@ -184,3 +184,6 @@ Treat that as preferred default unless the user explicitly asks to redesign.
 -   `references/package-replacements.md`
 -   `references/exceptions-template.md`
 -   `references/runbook-template.md`
+
+## Authors
+-  [Jim van Eijk](https://github.com/jimvaneijk)
