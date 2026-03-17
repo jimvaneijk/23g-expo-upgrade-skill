@@ -1,0 +1,4 @@
+interface:
+    display_name: '23G Expo Upgrade Playbook'
+    short_description: 'Upgrade Expo apps with compatibility checks and QA checklist'
+    default_prompt: 'Use $upgrading-expo as baseline when available, then upgrade this Expo app to the latest stable SDK, apply project exceptions, validate package compatibility, propose replacements for risky packages, and return a final QA checklist. If EAS is missing, include setup guidance in English with Expo.dev links.'
