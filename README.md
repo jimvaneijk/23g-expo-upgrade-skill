@@ -12,23 +12,19 @@ Deterministic skill/runbook for upgrading Expo apps to the latest stable SDK, va
 
 Canonical workflow: [`SKILL.md`](./SKILL.md)
 
-## Install (Codex)
+## Install with SKILLS.sh
 
-1. Create the target skills folder (if it does not exist):
-
+Run the following command: 
 ```bash
-mkdir -p "$CODEX_HOME/skills/23g-expo-upgrade-playbook"
+npx skills add jimvaneijk/23g-expo-upgrade-skill
 ```
 
-2. Copy this repository's skill files into that folder:
-
+Install the Expo Upgrade Skill
 ```bash
-cp -R . "$CODEX_HOME/skills/23g-expo-upgrade-playbook"
+npx skills add expo/skills
 ```
 
-3. Restart Codex (or start a new session) so the skill is reloaded.
-
-## Install (Claude Code)
+## Manual Install (Claude Code)
 
 If you also want to use this with Claude Code:
 
